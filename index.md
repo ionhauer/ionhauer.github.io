@@ -32,6 +32,8 @@ His board positions include [GEMESYS](https://gemesys.tech), [kiutra](https://ki
 
 ## Articles
 
+🗞️ [2027 will reward more efficient, not bigger AI](https://www.eu-startups.com/2026/11/opinion-2027-will-reward-more-efficient-not-bigger-ai/) (EU-Startups, 30 Nov 2026)
+
 🗞️ [The quantum reality check: Why 2026 will be the year of the hard pivot](https://techfundingnews.com/quantum-industry-2026-consolidation-customer-wallets-vc-predictions/) (Tech Funding News, 15 Dec 2025)
 
 🗞️ [Why the AI Infrastructure Bubble Will Burst (and What Replaces It)](https://siliconvalleysjournal.com/2025/12/09/why-the-ai-infrastructure-bubble-will-burst-and-what-replaces-it/) (Silicon Valleys Journal, 9 Dec 2025)
