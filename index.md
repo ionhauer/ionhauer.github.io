@@ -54,6 +54,8 @@ His board positions include [GEMESYS](https://gemesys.tech), [kiutra](https://ki
 
 ## Commentaries
 
+✍🏻 [42 European growth-stage startups to watch, according to top VCs](https://techfundingnews.com/growth-stage-european-startups-investors-watching-2026/) (Tech Funding News, 11 Dec 2026)
+
 ✍🏻 [Technologie: Rekordfinanzierung für deutsches Quanten-Start-up](https://www.handelsblatt.com/technik/forschung-innovation/technologie-rekordfinanzierung-fuer-deutsches-quanten-start-up/100266111.html) (Handelsblatt, 3 Nov 2026)
 
 ✍🏻 [15 photonics startups to watch, according to VCs](https://sifted.eu/articles/15-photonics-startups-to-watch-according-to-vcs) (Sifted, 2 Nov 2026)
