@@ -54,6 +54,8 @@ His board positions include [GEMESYS](https://gemesys.tech), [kiutra](https://ki
 
 ## Commentaries
 
+✍🏻 [61 European seed startups to watch, according to top VCs](https://techfundingnews.com/european-seed-startups-to-watch-investor-picks-2026/) (Tech Funding News, 18 Dec 2026)
+
 ✍🏻 [Advanced materials in 2026: lots of strategy but a lot less money… so far](https://biforesight.com/materials/advanced-materials-in-2026-lots-of-strategy-but-a-lot-less-money-so-far/) (BI Foresight, 11 Dec 2026)
 
 ✍🏻 [42 European growth-stage startups to watch, according to top VCs](https://techfundingnews.com/growth-stage-european-startups-investors-watching-2026/) (Tech Funding News, 11 Dec 2026)
