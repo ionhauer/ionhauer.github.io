@@ -32,6 +32,8 @@ His board positions include [GEMESYS](https://gemesys.tech), [kiutra](https://ki
 
 ## Articles
 
+🗞️ [Quantum in 2027: the picks and shovels](https://techfundingnews.com/opinion-quantum-investors-wrong-layer-components-europe/) (Tech Funding News, 22 Dec 2026)
+
 🗞️ [2027 will reward more efficient, not bigger AI](https://www.eu-startups.com/2026/11/opinion-2027-will-reward-more-efficient-not-bigger-ai/) (EU-Startups, 30 Nov 2026)
 
 🗞️ [The quantum reality check: Why 2026 will be the year of the hard pivot](https://techfundingnews.com/quantum-industry-2026-consolidation-customer-wallets-vc-predictions/) (Tech Funding News, 15 Dec 2025)
